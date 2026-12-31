@@ -1,0 +1,12 @@
+{
+  "what": "KEYMATRIX (FM-1_755) — 4-voice polyphonic rhythmic chords, stabs & DX7/FM keyboard generator for M-VAVE FM-1: Rhodes EP, Wurlitzer, 90s House Piano, Dub Techno Stabs & Clavinet, 12 comping styles, Live/Step/Arp recording with INSPIRE/POLISH AI variation engine, 27-key CHOP FX, 32 Flash slots, and Cyber-Neon OTA installer.",
+  "kinds": [
+    "synth",
+    "keys",
+    "sequencer"
+  ],
+  "play": "https://audiotech.projetoprimata.com/keymatrix/",
+  "image": "docs/card.png",
+  "color": "#00E5A0",
+  "verify": "hub-pending"
+}
